@@ -1,5 +1,5 @@
-// The words. Shorten freely, but add no
-// claims, skills or numbers that are not in it, and keep simulation results labelled as such.
+// The words. Shorten freely, but add no claims,
+// skills or numbers, and keep simulation results labelled as such.
 // AWS figures: only the ones printed in resume.pdf.
 const gh = 'https://github.com/UditKarth/', garden = 'https://uditkarthik.vercel.app/';
 
@@ -8,7 +8,7 @@ export const person = {
   headline: 'I build backend systems and AI tools that other engineers rely on.',
   about: 'Software Engineer on Amazon Data Firehose at AWS. I like problems where cost, scale and safety all matter at once, and I like owning the result after launch. Lately that has meant AI agents for on-call engineers. On my own time I build robot-learning systems, from reinforcement learning in JAX to policies on a real robot arm.',
   place: 'San Francisco, CA',
-  resume: '../resume.pdf',
+  resume: 'resume.pdf',
   github: 'https://github.com/UditKarth',
   linkedin: 'https://www.linkedin.com/in/udit-karthikeyan-8a454b236/',
   writing: garden,

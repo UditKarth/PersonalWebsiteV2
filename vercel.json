@@ -1,11 +1,7 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
-  "headers": [
-    {
-      "source": "/vendor/(.*)",
-      "headers": [
-        { "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }
-      ]
-    }
+  "redirects": [
+    { "source": "/Project.dc.html", "has": [{ "type": "query", "key": "p", "value": "(?<slug>pouring|gazebo)" }], "destination": "/read.html#:slug", "permanent": true },
+    { "source": "/Project.dc.html", "destination": "/read.html#projects", "permanent": true }
   ]
 }

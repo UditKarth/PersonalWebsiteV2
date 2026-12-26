@@ -26,7 +26,7 @@ ul { display: grid; gap: 8px; color: var(--soft); }
 .badge { color: var(--star); }
 .links { display: flex; flex-wrap: wrap; gap: 6px 22px; }
 
-/* the version's opening scene, as a still */
+/* the opening scene, as a still */
 .still { position: absolute; inset: 0 0 auto; height: clamp(210px, 36vh, 340px); background: center / cover; -webkit-mask: linear-gradient(#000 45%, transparent); mask: linear-gradient(#000 45%, transparent); z-index: -1; }
 .still::after { content: ''; position: absolute; inset: 0 0 auto; height: 110px; background: linear-gradient(rgb(11 12 20 / .82) 35%, transparent); }   /* quiet behind the menu */
 .top { padding: calc(clamp(210px, 36vh, 340px) - 64px) 0 44px; }

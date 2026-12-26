@@ -1,6 +1,6 @@
 // Marbles: one small world per job, coming close, opening up, rolling away.
-// Built for version B from the Marble visual. The last world is not painted here:
-// it is the next scene (Trails in B, Lanterns in C), seen through the glass, so entering it is seamless.
+// The last world is not painted here: it is the next scene (Trails), seen through the glass,
+// so entering it is seamless.
 import { lerp, zoomTo, smooth, clamp01 } from '../engine/journey.js';
 
 // Where the marbles are at scroll s. stops: [starts coming, is close, starts leaving, is gone]

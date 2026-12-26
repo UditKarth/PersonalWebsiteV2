@@ -150,22 +150,3 @@ vec3 addGrain(vec3 col) {
   return col + (n * .66 + m * .66) * w + chroma * w * .22;
 }
 `;
-
-export const epilogue = /* glsl */ `
-void main() {
-  float S = min(uRes.x, uRes.y);
-  PX = 1. / S;
-  HALF = .5 * uRes / S;
-  WIDE = smoothstep(.75, 1.35, uRes.x / uRes.y);
-  ENTER = min(uIntro, smoothstep(-1., -.12, uScroll));
-  EXIT = smoothstep(.10, 1., uScroll);
-  vec2 p = (gl_FragCoord.xy - .5 * uRes) / S - uFocus * HALF;
-  float dust = .06;
-  vec3 col = scene(p, dust);
-  col = max(col, 0.);
-  vec3 over = max(col - .82, 0.);                    // soft shoulder, always monotonic
-  col = min(col, .82) + .18 * (1. - exp(-over / .18));
-  col = addDust(col, p, dust);
-  outColor = vec4(addGrain(col), 1.);
-}
-`;

@@ -2,8 +2,6 @@
 import { person, stats, awsJob, awsStudies, earlier, school, featured, more, skills, also, posts } from './content.js';
 import { diagrams } from './diagrams.js';
 
-const asked = new URLSearchParams(location.search).get('v');
-const v = ['a', 'b', 'c'].includes(asked) ? asked : 'b';
 const $ = q => document.querySelector(q), $$ = q => [...document.querySelectorAll(q)];
 const calm = matchMedia('(prefers-reduced-motion: reduce)');
 
@@ -27,8 +25,8 @@ const names = text => text.replace(/AWS \((.*?)\)/, '$1').split(', ');
 const skill = n => uses(n).length ? `<button data-skill="${n}" aria-pressed="false">${n}</button>` : `<span>${n}</span>`;
 
 $('main').innerHTML = `
-<div class="still" style="background-image:url(still-${v}.jpg)" aria-hidden="true"></div>
-<div class="bar"><a class="back" href="./?v=${v}#back">Full experience</a>
+<div class="still" style="background-image:url(site/still.jpg)" aria-hidden="true"></div>
+<div class="bar"><a class="back" href="./#back">Full experience</a>
   <nav aria-label="Sections">${['experience', 'projects', 'skills', 'contact'].map(s => `<a href="#${s}">${s[0].toUpperCase() + s.slice(1)}</a>`).join('')}</nav>
   <div class="act"><a class="button" href="${person.resume}" target="_blank" rel="noopener">Résumé</a></div></div>
 <header class="top">

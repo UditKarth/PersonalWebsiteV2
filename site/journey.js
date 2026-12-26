@@ -1,19 +1,17 @@
-// Version B: into the eclipse, past the marbles, under turning stars that wind up into
+// The choreography: into the eclipse, past the marbles, under turning stars that wind up into
 // a galaxy, then rain, and up off the water to the horizon.
-import corona from '../sections/hero/corona.js';
-import trails from '../sections/experience/trails.js';
-import spiral from '../sections/education/spiral.js';
-import echo from '../sections/skills/echo.js';
-import tide from '../sections/contact/tide.js';
-import marbles, { roll } from './marbles.js';
+import corona from '../scenes/corona.js';
+import trails from '../scenes/trails.js';
+import spiral from '../scenes/spiral.js';
+import echo from '../scenes/echo.js';
+import tide from '../scenes/tide.js';
+import marbles, { roll } from '../scenes/marbles.js';
 import { lerp, zoomTo, bump, span, smooth, clamp01 } from '../engine/journey.js';
 
 // when each marble starts approaching, is close, starts leaving, is gone
 const ORBS = [[1.9, 3.1, 4.3, 5.5], [4.5, 5.7, 6.9, 8.1], [7.1, 8.3, 9.5, 99]];
 
 export default {
-  id: 'b',
-  name: 'Corona to Tide',
   scenes: { corona, marbles, trails, spiral, echo, tide },
   length: 23.1,
   rests: [[0, 0], [1.9, 3.6], [5, 6.3], [7.6, 8.9], [10.2, 11.6], [13.3, 14.7], [17.7, 19.5], [21.1, 23.1]],
